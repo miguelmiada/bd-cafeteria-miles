@@ -34,7 +34,7 @@ Depois de concluir o curso de SQL da Alura (Joins, Views e Transações), quis v
 | --- | --- |
 | `index.html` | O painel (página única) |
 | `Cafe.db` | Banco SQLite com clientes, produtos, pedidos e itens |
-| `01_joins.sql` | Exercícios de INNER, LEFT, RIGHT e FULL JOIN |
+| `consultas_joins.sql` | Exercícios de INNER, LEFT, RIGHT e FULL JOIN |
 | `consulta_where_having.sql` | Exercícios de WHERE, GROUP BY, HAVING e subqueries |
 | `docs/print-painel.png` | Imagem usada neste README |
 
